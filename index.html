@@ -175,7 +175,7 @@ function toast(msg){const t=document.createElement('div');t.className='toast';t.
 load();
 </script>
 <script>
-const GK_CONFIG={app:'Shelfline',pkg:'com.tigerbrands.shelfline',accent:'#C96F4A',bg:'#F7F2E9',ink:'#1E1B16',
+const GK_CONFIG={app:'Shelfline',pkg:'com.tigerbrandsglobal.shelfline',accent:'#C96F4A',bg:'#F7F2E9',ink:'#1E1B16',
   onboard:[{h:'Read more. Track less.',p:'One-tap page logging, a streak that respects your life, and stats that build themselves. No social feed, ever.'},{h:'Start a book',p:'Title and total pages, that is all. Then tap +25 after each session and watch the shelf fill.'}],askAfterWins:1};
 const GK={
   s:{get(k,d){try{const v=localStorage.getItem('gk_'+GK_CONFIG.app+'_'+k);return v!==null?JSON.parse(v):d}catch(e){return d}},set(k,v){try{localStorage.setItem('gk_'+GK_CONFIG.app+'_'+k,JSON.stringify(v))}catch(e){}}},
